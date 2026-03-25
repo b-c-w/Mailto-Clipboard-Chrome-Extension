@@ -1,0 +1,12 @@
+{
+    "manifest_version": 3,
+    "name": "Mailto Clipboard",
+    "version": "1.0",
+    "description": "Copies email addresses to clipboard instead of opening an email client",
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ]
+}
